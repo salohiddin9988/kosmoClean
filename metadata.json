@@ -1,0 +1,5 @@
+{
+  "name": "Space Debris Mission Control",
+  "description": "A NASA-inspired mission control platform for real-time tracking of space objects, conjunction event analysis, and accessing a detailed catalog of orbital debris.",
+  "requestFramePermissions": []
+}
